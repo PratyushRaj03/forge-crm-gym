@@ -55,9 +55,9 @@ Source files are distributed cleanly as a sanitized release archive with **no `.
 | --- | --- |
 | **Archive** | `forge-crm-gym-source-v2.0.0.zip` |
 | **Version** | `v2.0.0` |
-| **Size** | `4.57 MB` (`4,790,573` bytes) |
+| **Size** | `4.57 MB` (`47,90,107` bytes) |
 | **Direct Download** | [Download forge-crm-gym-source-v2.0.0.zip](https://github.com/PratyushRaj03/forge-crm-gym/releases/download/v2.0.0/forge-crm-gym-source-v2.0.0.zip) |
-| **SHA256** | `45b3f4efd87e102305ae9d41a8558cee66cb20560de78fde726fffc968fe6ebe` |
+| **SHA256** | `62b804eb2ef0e902a794127247157fc46143d3e19036c03f5de0cb374bc24160` |
 
 ### Verify Checksum (Windows PowerShell)
 
