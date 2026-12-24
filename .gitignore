@@ -1,0 +1,19 @@
+# dependencies
+/node_modules
+/.next/
+/out/
+/build
+
+# env & private service account keys
+.env
+.env*
+!.env.example
+*firebase-adminsdk*.json
+serviceAccountKey*.json
+
+# logs & local state
+*.log
+*.tsbuildinfo
+.vercel
+.firebase/
+.DS_Store

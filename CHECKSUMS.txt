@@ -1,0 +1,3 @@
+# SHA256 Checksums — FORGE CRM Releases
+
+45b3f4efd87e102305ae9d41a8558cee66cb20560de78fde726fffc968fe6ebe  forge-crm-gym-source-v2.0.0.zip
